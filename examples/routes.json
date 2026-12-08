@@ -1,0 +1,17 @@
+{
+  "GET /items": {
+    "status": 200,
+    "body": [
+      {
+        "id": 1,
+        "name": "demo"
+      }
+    ]
+  },
+  "POST /items": {
+    "status": 201,
+    "body": {
+      "ok": true
+    }
+  }
+}
